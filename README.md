@@ -22,5 +22,10 @@ Currently shipping self-hosted infra, SPFx web apps, and running a quantum compu
 - [**claude-engineering-resume**](https://github.com/Gabrcodes/claude-engineering-resume): Claude Code skill that reviews engineering resumes
 
 <p align="left">
+  <img height="160" alt="GitHub stats" src="https://gabrcodes-readme-stats.vercel.app/api?username=Gabrcodes&show_icons=true&theme=radical&hide_border=true&count_private=true" />
+  <img height="160" alt="Most used languages" src="https://gabrcodes-readme-stats.vercel.app/api/top-langs/?username=Gabrcodes&layout=compact&theme=radical&hide_border=true&langs_count=6&hide=zig" />
+</p>
+
+<p align="left">
   <img src="https://streak-stats.demolab.com?user=Gabrcodes&theme=radical&hide_border=true" />
 </p>
